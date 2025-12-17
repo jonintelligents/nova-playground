@@ -1,0 +1,290 @@
+id: habit_building
+title: Habit Building & Behavior Change
+items:
+  - id: fundamentals
+    title: The Fundamentals (Tiny Changes, Big Difference)
+    items:
+      - id: nature_of_atomic_habits
+        title: The Nature of Atomic Habits
+        items:
+          - id: small_improvements
+            title: Extremely small improvements
+          - id: sustainable
+            title: Sustainable within a larger system
+          - id: immense_energy
+            title: Source of immense energy over time
+          - id: linked_habits
+            title: Link habits as parts of a larger system
+
+      - id: habits_compound
+        title: Habits Compound Over Time
+        items:
+          - id: one_percent
+            title: 1% improvements add up dramatically
+          - id: accumulate
+            title: Small improvements accumulate into remarkable results
+          - id: lagging_measures
+            title: Outcomes are lagging measures of habits
+          - id: quality_of_life
+            title: Quality of life depends on quality of habits
+
+      - id: systems_over_goals
+        title: Focus on Systems Over Goals
+        items:
+          - id: goals_achieve
+            title: Goals are meant to achieve
+          - id: systems_processes
+            title: Systems are processes that lead to results
+          - id: fall_to_systems
+            title: You fall to the level of your systems
+          - id: problems_with_goals
+            title: Problems with goal focus
+            items:
+              - id: same_goals
+                title: Winners and losers share the same goals
+              - id: temporary_change
+                title: Achieving a goal is only a temporary change
+              - id: restrict_happiness
+                title: Goals restrict long-term happiness
+              - id: conflict_progress
+                title: Goals conflict with long-term progress
+
+      - id: plateau_of_latent_potential
+        title: Plateau of Latent Potential
+        items:
+          - id: not_linear
+            title: Progress is not linear
+          - id: breakthroughs
+            title: Breakthroughs follow long periods of stagnation
+          - id: invisible_work
+            title: Work is often invisible until results appear
+
+      - id: power_of_habits
+        title: The Power of Habits
+        items:
+          - id: shape_identity
+            title: Habits shape identity
+          - id: gradual_progress
+            title: Progress is gradual, not overnight
+          - id: rewarded_repeated
+            title: What is rewarded is repeated
+
+  - id: identity_and_habits
+    title: Identity and Habits
+    items:
+      - id: three_levels
+        title: Three Levels of Behavior Change
+        items:
+          - id: outcomes
+            title: Outcomes
+            description: what you get
+          - id: processes
+            title: Processes
+            description: what you do
+          - id: identity
+            title: Identity
+            description: who you believe you are
+
+      - id: identity_based_habits
+        title: Focus on Identity-Based Habits
+        items:
+          - id: become_identity
+            title: "Goal: become a new identity, not just achieve outcomes"
+          - id: behavior_reinforces
+            title: Behavior reinforces identity with each repetition
+          - id: real_change
+            title: The real change is identity change
+          - id: pride_self_image
+            title: Habits evidence personal pride and self-image
+
+      - id: changing_identity
+        title: Two-Step Process to Changing Identity
+        items:
+          - id: step_1
+            title: Decide the type of person you want to be
+          - id: step_2
+            title: Prove it to yourself with small wins
+
+      - id: identity_emerges
+        title: Identity Emerges From Habits
+        items:
+          - id: vote_for_identity
+            title: Every action is a vote for the type of person you want to become
+
+  - id: habit_loop
+    title: The Habit Loop (4 Stages)
+    items:
+      - id: cue
+        title: Cue
+        items:
+          - id: triggers_behavior
+            title: Triggers behavior
+          - id: cue_categories
+            title: Categories
+            items:
+              - id: time
+                title: Time
+              - id: location
+                title: Location
+              - id: preceding_event
+                title: Preceding event
+              - id: emotional_state
+                title: Emotional state
+              - id: other_people
+                title: Other people
+
+      - id: craving
+        title: Craving
+        items:
+          - id: desire_change
+            title: Desire for the change in state
+          - id: motivation_behind
+            title: Motivation behind habits
+
+      - id: response
+        title: Response
+        items:
+          - id: actual_habit
+            title: The actual habit performed
+          - id: depends_on
+            title: Depends on
+            items:
+              - id: motivation
+                title: Motivation
+              - id: friction
+                title: Friction
+              - id: ability
+                title: Ability
+
+      - id: reward
+        title: Reward
+        items:
+          - id: satisfies_craving
+            title: Satisfies craving
+          - id: reinforces_loop
+            title: Reinforces habit loop
+          - id: teaches_brain
+            title: Teaches the brain what to repeat
+
+  - id: four_laws
+    title: The Four Laws of Behavior Change
+    items:
+      - id: law_1
+        title: "1st Law: Make It Obvious (Cue)"
+        items:
+          - id: habit_stacking
+            title: Habit stacking (after X, I will Y)
+          - id: implementation_intentions
+            title: Implementation intentions (when/where)
+          - id: environment_design
+            title: Environment design (visual cues)
+          - id: self_awareness
+            title: Self-awareness through habit tracking
+
+      - id: law_2
+        title: "2nd Law: Make It Attractive (Craving)"
+        items:
+          - id: temptation_bundling
+            title: Temptation bundling
+          - id: social_norms
+            title: Social norms
+            items:
+              - id: imitate_close
+                title: Imitate the close
+              - id: imitate_many
+                title: Imitate the many
+              - id: imitate_powerful
+                title: Imitate the powerful
+          - id: reframe_positively
+            title: Reframe habits positively
+          - id: dopamine_loops
+            title: Dopamine-driven feedback loops
+
+      - id: law_3
+        title: "3rd Law: Make It Easy (Response)"
+        items:
+          - id: reduce_friction
+            title: Reduce friction
+          - id: optimize_convenience
+            title: Optimize for convenience
+          - id: least_effort
+            title: The Law of Least Effort
+          - id: repetition_not_perfection
+            title: Focus on repetition, not perfection
+          - id: two_minute_rule
+            title: The Two-Minute Rule
+          - id: prime_environment
+            title: Prime the environment
+          - id: automation
+            title: Automation and simplification
+
+      - id: law_4
+        title: "4th Law: Make It Satisfying (Reward)"
+        items:
+          - id: immediate_rewards
+            title: Immediate rewards matter
+          - id: habit_tracking
+            title: Habit tracking and visual progress
+          - id: never_miss_twice
+            title: Never miss twice
+          - id: accountability
+            title: Accountability partners
+          - id: reinforcement
+            title: Reinforcement schedules
+
+  - id: breaking_bad_habits
+    title: Breaking Bad Habits (Inversion of the Laws)
+    items:
+      - id: make_invisible
+        title: Make it Invisible
+      - id: make_unattractive
+        title: Make it Unattractive
+      - id: make_difficult
+        title: Make it Difficult
+      - id: make_unsatisfying
+        title: Make it Unsatisfying
+
+  - id: advanced_tactics
+    title: Advanced Tactics (Mastery)
+    items:
+      - id: goldilocks_rule
+        title: The Goldilocks Rule
+        items:
+          - id: motivation_peaks
+            title: Motivation peaks when tasks are just challenging enough
+          - id: avoid_boredom
+            title: Avoid boredom and burnout
+
+      - id: deliberate_practice
+        title: Deliberate Practice
+        items:
+          - id: stretch_skills
+            title: Stretch skills at the edge of ability
+          - id: focus_improvement
+            title: Focus on improvement, not just repetition
+          - id: feedback_essential
+            title: Feedback is essential
+
+      - id: downside_good_habits
+        title: Downside of Good Habits
+        items:
+          - id: complacency
+            title: Habits can lead to complacency
+          - id: reflection
+            title: Need periodic reflection and refinement
+          - id: continuous_adjustment
+            title: Mastery requires continuous adjustment
+
+  - id: long_term_success
+    title: Long-Term Success
+    items:
+      - id: vehicles_identity
+        title: Habits are vehicles for identity
+      - id: systems_beat_motivation
+        title: Systems beat motivation
+      - id: environment_beats_willpower
+        title: Environment beats willpower
+      - id: consistency_compounds
+        title: Consistency compounds
+      - id: mastery_process
+        title: Mastery is a process, not a destination
